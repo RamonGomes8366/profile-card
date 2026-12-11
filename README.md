@@ -35,5 +35,5 @@ profile-card/
 
 ## Autor
 
-Seu Nome
+Pedro Ramon Gomes
 [LinkedIn](https://www.linkedin.com/in/pedroramongomes/)
